@@ -26,7 +26,7 @@ export const MOCK_USERS: UserInfo[] = [
     realName: 'Admin',
     roles: ['admin'],
     username: 'admin',
-    homePath: '/workspace',
+    homePath: '/analytics',
   },
   {
     id: 2,
@@ -59,6 +59,7 @@ export const MOCK_CODES = [
 const dashboardMenus = [
   {
     meta: {
+      hideInMenu: true,
       order: -1,
       title: 'page.dashboard.title',
     },
@@ -72,15 +73,8 @@ const dashboardMenus = [
         component: '/dashboard/analytics/index',
         meta: {
           affixTab: true,
+          hideInMenu: true,
           title: 'page.dashboard.analytics',
-        },
-      },
-      {
-        name: 'Workspace',
-        path: '/workspace',
-        component: '/dashboard/workspace/index',
-        meta: {
-          title: 'page.dashboard.workspace',
         },
       },
     ],
@@ -194,16 +188,17 @@ export const MOCK_MENUS = [
 export const MOCK_MENU_LIST = [
   {
     id: 1,
-    name: 'Workspace',
+    name: 'Analytics',
     status: 1,
     type: 'menu',
     icon: 'mdi:dashboard',
-    path: '/workspace',
-    component: '/dashboard/workspace/index',
+    path: '/analytics',
+    component: '/dashboard/analytics/index',
     meta: {
-      icon: 'carbon:workspace',
-      title: 'page.dashboard.workspace',
+      icon: 'lucide:area-chart',
+      title: 'page.dashboard.analytics',
       affixTab: true,
+      hideInMenu: true,
       order: 0,
     },
   },
@@ -419,3 +414,4 @@ export const TIME_ZONE_OPTIONS: TimezoneOption[] = [
     timezone: 'Asia/Seoul',
   },
 ];
+

@@ -19,6 +19,7 @@ import {
   VxeUI,
   VxeUpload,
 } from 'vxe-pc-ui';
+import deDE from 'vxe-pc-ui/lib/language/de-DE';
 import enUS from 'vxe-pc-ui/lib/language/en-US'; // 导入默认的语言
 import zhCN from 'vxe-pc-ui/lib/language/zh-CN';
 import {
@@ -122,6 +123,7 @@ export function setupVbenVxeTable(setupOptions: SetupVxeTable) {
   const localMap = {
     'zh-CN': normalizeVxeLocale(zhCN),
     'en-US': normalizeVxeLocale(enUS),
+    'de-DE': normalizeVxeLocale(deDE),
   };
 
   watch(

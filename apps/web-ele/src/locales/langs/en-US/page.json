@@ -1,15 +1,71 @@
 {
+  "app": {
+    "name": "Air-Ground Delivery"
+  },
   "auth": {
     "login": "Login",
     "register": "Register",
     "codeLogin": "Code Login",
-    "qrcodeLogin": "Qr Code Login",
-    "forgetPassword": "Forget Password",
+    "qrcodeLogin": "QR Code Login",
+    "forgetPassword": "Forgot Password",
     "profile": "Profile"
   },
   "dashboard": {
     "title": "Dashboard",
     "analytics": "Analytics",
     "workspace": "Workspace"
+  },
+  "analyticsHome": {
+    "todayCompletedTasks": "Completed Today",
+    "totalCompletedTasks": "Total Completed",
+    "todayAbnormalTasks": "Abnormal Today",
+    "totalAbnormalTasks": "Total Abnormal",
+    "inProgressTasks": "In Progress",
+    "currentInProgress": "Currently In Progress",
+    "taskCompletionRate": "Task Completion Rate",
+    "completed": "Completed",
+    "abnormal": "Abnormal",
+    "drone": "Drone",
+    "groundRobot": "Ground Robot",
+    "landingPlatform": "Landing Platform",
+    "onlineTotal": "Online / Total",
+    "availableTotal": "Available / Total",
+    "offlineDrones": "Offline {count}",
+    "offlineRobots": "Offline {count}",
+    "unavailablePlatforms": "Unavailable {count}",
+    "platformThroughput": "Platform Throughput",
+    "throughputCapacity": "Throughput Capacity",
+    "sortiesPerHour": "{value} sorties/hour",
+    "alertTrend24h": "24h Alert Trend",
+    "last24Hours": "Last 24 Hours",
+    "alertCount": "Alert Count",
+    "times": "{value} times"
+  },
+  "home": {
+    "title": "Home"
+  },
+  "drone": {
+    "title": "Drone Management"
+  },
+  "robot": {
+    "title": "Robot Management"
+  },
+  "platform": {
+    "title": "Landing Platform Management"
+  },
+  "task": {
+    "title": "Task Management"
+  },
+  "alert": {
+    "title": "Alert Center"
+  },
+  "account": {
+    "title": "User Account Management"
+  },
+  "operationLog": {
+    "title": "Operation Logs"
+  },
+  "vben": {
+    "about": "About"
   }
 }

@@ -1,0 +1,71 @@
+{
+  "app": {
+    "name": "Air-Ground Delivery"
+  },
+  "auth": {
+    "login": "Anmelden",
+    "register": "Registrieren",
+    "codeLogin": "Code-Anmeldung",
+    "qrcodeLogin": "QR-Code-Anmeldung",
+    "forgetPassword": "Passwort vergessen",
+    "profile": "Profil"
+  },
+  "dashboard": {
+    "title": "Uebersicht",
+    "analytics": "Analyse",
+    "workspace": "Arbeitsbereich"
+  },
+  "analyticsHome": {
+    "todayCompletedTasks": "Heute erledigte Aufgaben",
+    "totalCompletedTasks": "Erledigte Aufgaben gesamt",
+    "todayAbnormalTasks": "Heutige Stoerfaelle",
+    "totalAbnormalTasks": "Stoerfaelle gesamt",
+    "inProgressTasks": "Laufende Aufgaben",
+    "currentInProgress": "Aktuell laufend",
+    "taskCompletionRate": "Aufgabenerfuellungsrate",
+    "completed": "Erledigt",
+    "abnormal": "Stoerung",
+    "drone": "Drohne",
+    "groundRobot": "Bodenroboter",
+    "landingPlatform": "Landeplattform",
+    "onlineTotal": "Online / Gesamt",
+    "availableTotal": "Verfuegbar / Gesamt",
+    "offlineDrones": "Offline {count}",
+    "offlineRobots": "Offline {count}",
+    "unavailablePlatforms": "Nicht verfuegbar {count}",
+    "platformThroughput": "Plattform-Durchsatz",
+    "throughputCapacity": "Durchsatzkapazitaet",
+    "sortiesPerHour": "{value} Einsaetze/Stunde",
+    "alertTrend24h": "24h-Alarmtrend",
+    "last24Hours": "Letzte 24 Stunden",
+    "alertCount": "Alarmanzahl",
+    "times": "{value} Mal"
+  },
+  "home": {
+    "title": "Startseite"
+  },
+  "drone": {
+    "title": "Drohnenverwaltung"
+  },
+  "robot": {
+    "title": "Roboterverwaltung"
+  },
+  "platform": {
+    "title": "Landeplattform-Verwaltung"
+  },
+  "task": {
+    "title": "Aufgabenverwaltung"
+  },
+  "alert": {
+    "title": "Alarmzentrum"
+  },
+  "account": {
+    "title": "Benutzerkontenverwaltung"
+  },
+  "operationLog": {
+    "title": "Betriebsprotokolle"
+  },
+  "vben": {
+    "about": "Info"
+  }
+}

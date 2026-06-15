@@ -1,4 +1,7 @@
 {
+  "app": {
+    "name": "空地协同管理后台"
+  },
   "auth": {
     "login": "登录",
     "register": "注册",
@@ -11,5 +14,58 @@
     "title": "概览",
     "analytics": "分析页",
     "workspace": "工作台"
+  },
+  "analyticsHome": {
+    "todayCompletedTasks": "今日完成任务",
+    "totalCompletedTasks": "总完成任务",
+    "todayAbnormalTasks": "今日异常任务",
+    "totalAbnormalTasks": "总异常任务",
+    "inProgressTasks": "进行中任务",
+    "currentInProgress": "当前进行中",
+    "taskCompletionRate": "任务完成率",
+    "completed": "已完成",
+    "abnormal": "异常",
+    "drone": "无人机",
+    "groundRobot": "地面机器人",
+    "landingPlatform": "起降平台",
+    "onlineTotal": "在线 / 总数",
+    "availableTotal": "可用 / 总数",
+    "offlineDrones": "离线 {count} 架",
+    "offlineRobots": "离线 {count} 台",
+    "unavailablePlatforms": "不可用 {count} 座",
+    "platformThroughput": "平台吞吐能力",
+    "throughputCapacity": "吞吐能力",
+    "sortiesPerHour": "{value} 架次/小时",
+    "alertTrend24h": "24小时告警趋势",
+    "last24Hours": "最近 24 小时",
+    "alertCount": "告警数量",
+    "times": "{value} 次"
+  },
+  "home": {
+    "title": "首页"
+  },
+  "drone": {
+    "title": "无人机管理"
+  },
+  "robot": {
+    "title": "机器人管理"
+  },
+  "platform": {
+    "title": "起降平台管理"
+  },
+  "task": {
+    "title": "任务管理"
+  },
+  "alert": {
+    "title": "告警中心"
+  },
+  "account": {
+    "title": "用户账号管理"
+  },
+  "operationLog": {
+    "title": "操作日志"
+  },
+  "vben": {
+    "about": "关于"
   }
 }

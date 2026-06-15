@@ -118,6 +118,11 @@ const logoTheme = computed(() => {
   return showLogoInHeader ? headerTheme.value : sidebarTheme.value;
 });
 
+const appName = computed(() => {
+  i18n.global.locale.value;
+  return $t('page.app.name');
+});
+
 const {
   handleMenuSelect,
   handleMenuOpen,
@@ -291,7 +296,7 @@ const headerSlots = computed(() => {
         :collapsed="logoCollapsed"
         :src="preferences.logo.source"
         :src-dark="preferences.logo.sourceDark"
-        :text="preferences.app.name"
+        :text="appName"
         :theme="logoTheme"
         @click="clickLogo"
       >
@@ -382,7 +387,7 @@ const headerSlots = computed(() => {
       <VbenLogo
         v-if="preferences.logo.enable"
         :fit="preferences.logo.fit"
-        :text="preferences.app.name"
+        :text="appName"
         :theme="sidebarThemeSub"
       >
         <template v-if="$slots['logo-text']" #text>

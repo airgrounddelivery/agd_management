@@ -5,12 +5,12 @@ import { $t } from '#/locales';
 const routes: RouteRecordRaw[] = [
   {
     meta: {
-      icon: 'lucide:layout-dashboard',
-      order: -1,
+      hideInMenu: true,
       title: $t('page.dashboard.title'),
     },
     name: 'Dashboard',
     path: '/dashboard',
+    redirect: '/analytics',
     children: [
       {
         name: 'Analytics',
@@ -18,17 +18,9 @@ const routes: RouteRecordRaw[] = [
         component: () => import('#/views/dashboard/analytics/index.vue'),
         meta: {
           affixTab: true,
+          hideInMenu: true,
           icon: 'lucide:area-chart',
           title: $t('page.dashboard.analytics'),
-        },
-      },
-      {
-        name: 'Workspace',
-        path: '/workspace',
-        component: () => import('#/views/dashboard/workspace/index.vue'),
-        meta: {
-          icon: 'carbon:workspace',
-          title: $t('page.dashboard.workspace'),
         },
       },
     ],

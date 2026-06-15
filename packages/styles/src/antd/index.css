@@ -76,3 +76,32 @@
 .ant-app .form-valid-error .ant-picker-focused {
   box-shadow: 0 0 0 2px rgb(255 38 5 / 6%);
 }
+
+.agd-home-overview > .grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.agd-home-overview .rounded-xl {
+  min-height: 124px;
+}
+
+.agd-home-overview .p-6 {
+  padding: 16px;
+}
+
+.agd-home-overview .text-xl {
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+@media (max-width: 1200px) {
+  .agd-home-overview > .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .agd-home-overview > .grid {
+    grid-template-columns: 1fr;
+  }
+}

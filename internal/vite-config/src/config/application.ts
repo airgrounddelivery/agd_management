@@ -6,7 +6,7 @@ import path, { relative } from 'node:path';
 
 import { findMonorepoRoot } from '@vben/node-utils';
 
-import { NodePackageImporter } from 'sass-embedded';
+import { NodePackageImporter } from 'sass';
 import { defineConfig, loadEnv, mergeConfig } from 'vite';
 
 import { defaultImportmapOptions, getDefaultPwaOptions } from '../options';
@@ -80,7 +80,7 @@ function defineApplicationConfig(userConfigPromise?: DefineApplicationOptions) {
         host: true,
         port,
         warmup: {
-          // 预热文件
+          // 棰勭儹鏂囦欢
           clientFiles: [
             './index.html',
             './src/bootstrap.ts',
@@ -106,7 +106,7 @@ function createCssOptions(injectGlobalScss = true): CSSOptions {
           scss: {
             additionalData: (content: string, filepath: string) => {
               const relativePath = relative(root, filepath);
-              // apps下的包注入全局样式
+              // apps涓嬬殑鍖呮敞鍏ュ叏灞€鏍峰紡
               if (relativePath.startsWith(`apps${path.sep}`)) {
                 return `@use "@vben/styles/global" as *;\n${content}`;
               }

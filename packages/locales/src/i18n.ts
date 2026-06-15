@@ -1,5 +1,4 @@
 import type { App } from 'vue';
-import type { Locale } from 'vue-i18n';
 
 import type {
   ImportLocaleFn,
@@ -35,12 +34,12 @@ let loadMessages: LoadMessageFn;
  * @param modules
  */
 function loadLocalesMap(modules: Record<string, () => Promise<unknown>>) {
-  const localesMap: Record<Locale, ImportLocaleFn> = {};
+  const localesMap: Partial<Record<SupportedLanguagesType, ImportLocaleFn>> = {};
 
   for (const [path, loadLocale] of Object.entries(modules)) {
     const key = path.match(/([\w-]*)\.(json)/)?.[1];
     if (key) {
-      localesMap[key] = loadLocale as ImportLocaleFn;
+      localesMap[key as SupportedLanguagesType] = loadLocale as ImportLocaleFn;
     }
   }
   return localesMap;
@@ -55,9 +54,9 @@ function loadLocalesMap(modules: Record<string, () => Promise<unknown>>) {
 function loadLocalesMapFromDir(
   regexp: RegExp,
   modules: Record<string, () => Promise<unknown>>,
-): Record<Locale, ImportLocaleFn> {
-  const localesRaw: Record<Locale, Record<string, () => Promise<unknown>>> = {};
-  const localesMap: Record<Locale, ImportLocaleFn> = {};
+): Partial<Record<SupportedLanguagesType, ImportLocaleFn>> {
+  const localesRaw: Partial<Record<SupportedLanguagesType, Record<string, () => Promise<unknown>>>> = {};
+  const localesMap: Partial<Record<SupportedLanguagesType, ImportLocaleFn>> = {};
 
   // Iterate over the modules to extract language and file names
   for (const path in modules) {
@@ -65,11 +64,10 @@ function loadLocalesMapFromDir(
     if (match) {
       const [_, locale, fileName] = match;
       if (locale && fileName) {
-        if (!localesRaw[locale]) {
-          localesRaw[locale] = {};
-        }
+        const localeKey = locale as SupportedLanguagesType;
+        const localeFiles = (localesRaw[localeKey] ||= {});
         if (modules[path]) {
-          localesRaw[locale][fileName] = modules[path];
+          localeFiles[fileName] = modules[path];
         }
       }
     }
@@ -77,7 +75,7 @@ function loadLocalesMapFromDir(
 
   // Convert raw locale data into async import functions
   for (const [locale, files] of Object.entries(localesRaw)) {
-    localesMap[locale] = async () => {
+    localesMap[locale as SupportedLanguagesType] = async () => {
       const messages: Record<string, any> = {};
       for (const [fileName, importFn] of Object.entries(files)) {
         messages[fileName] = ((await importFn()) as any)?.default;
@@ -93,7 +91,7 @@ function loadLocalesMapFromDir(
  * Set i18n language
  * @param locale
  */
-function setI18nLanguage(locale: Locale) {
+function setI18nLanguage(locale: SupportedLanguagesType) {
   i18n.global.locale.value = locale;
 
   document?.querySelector('html')?.setAttribute('lang', locale);
